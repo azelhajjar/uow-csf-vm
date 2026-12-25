@@ -7,12 +7,9 @@ w="\033[0m"
 export USER=$(whoami)
 
 
-
-#STudent ID for screenshots script!
-cd /home/kali/Desktop
+cd /home/kali/
 git clone https://github.com/gkbrk/slowloris.git
 git clone https://github.com/jseidl/GoldenEye.git
-cd /home/kali/
 git clone https://github.com/palahsu/DDoS-Ripper.git
 
 
