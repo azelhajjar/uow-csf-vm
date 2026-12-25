@@ -10,7 +10,7 @@ w="\033[0m"
 # Define the configuration file path
 CONFIG_FILE="/etc/setoolkit/set.config"
 
-# Use sed to replace 'Apache_Server=OFF' with 'Apache_Server=ON'
-sed -i 's/^APACHE_SERVER=OFF/APACHE_SERVER=ON/' "$CONFIG_FILE"
+# Use sed to replace 'Apache_Server=ON' with 'Apache_Server=OFF'
+sed -i 's/^APACHE_SERVER=ON/APACHE_SERVER=OFF/' "$CONFIG_FILE"
 
 echo "Configuration updated successfully."
